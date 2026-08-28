@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Calculation</title>
+</head>
+<body>
+
+<script>
+
+    let total = Number(prompt("Enter Total Amount:"));
+    let trinco = Number(prompt("Enter Trinco Expense:"));
+    let nilaveli = Number(prompt("Enter Nilaveli Expense:"));
+    let petrol = Number(prompt("Enter Petrol Expense:"));
+    const deposite = Number(prompt("Enter Deposit Amount:"));
+
+    total = total - trinco;
+    document.writeln("After Trinco: " + total + "<br>");
+
+    total = total - nilaveli;
+    document.writeln("After Nilaveli: " + total + "<br>");
+
+    total = total - petrol;
+    document.writeln("After Petrol: " + total + "<br>");
+
+    total = total + deposite;
+    document.writeln("After Deposit: " + total + "<br>");
+
+    console.log("Final Total:", total);
+
+</script>
+
+</body>
+</html>
